@@ -42,14 +42,14 @@ p{margin:0 0 1em;max-width:66ch}
 
 /* Ana sayfa girişi */
 .hero{background:var(--ink);color:var(--stone);overflow:hidden;border-top:1px solid #2A4146}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:2rem;align-items:end}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:2rem;align-items:center}
 .hero-text{padding:5rem 0 4.5rem}
 .hero h1{color:var(--stone);font-size:clamp(2.3rem,5vw,3.6rem);line-height:1.08;letter-spacing:-.01em;margin:0 0 1.6rem;max-width:14ch}
 .hero-rule{width:4.5rem;height:1px;background:var(--brass);border:0;margin:0 0 1.6rem}
 .hero p{color:var(--on-ink);font-size:1.15rem;max-width:44ch}
 .hero-links{display:flex;flex-wrap:wrap;gap:.5rem 2rem;margin-top:2rem;font-size:1.05rem}
 .hero-links a{color:var(--stone)}
-.hero-figure{align-self:end;justify-self:end;margin-bottom:-2.5rem}
+.hero-figure{align-self:center;justify-self:center}
 .hero-figure img{display:block;height:26rem;width:auto;opacity:.92}
 
 /* İç sayfa başlığı */
@@ -163,7 +163,7 @@ section{padding:4.5rem 0}
   .hero .wrap,.intro .wrap,.areas-block .wrap,.team-block .wrap,.split,.with-toc{grid-template-columns:1fr}
   .intro .wrap,.areas-block .wrap,.team-block .wrap,.split{gap:1rem}
   .hero-text{padding:3rem 0 0}
-  .hero-figure{justify-self:end;margin:-1rem 0 -1.5rem}
+  .hero-figure{justify-self:center;margin:.5rem 0 2.5rem}
   .hero-figure img{height:13rem}
   .areas{columns:1}
   .team{grid-template-columns:1fr;gap:1.25rem}
